@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img"><title>Resident Evil 4 style spooky village illustration</title><rect width="400" height="240" fill="#3a3a5c"/><circle cx="90" cy="60" r="34" fill="#edebff" stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 190 Q120 150 240 180 T400 170 V240H0Z" fill="#1a1a2e" stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="230" y="110" width="110" height="80" fill="#3a2f3f"/><polygon points="216,110 285,60 354,110" fill="#5a2430"/><rect x="262" y="140" width="26" height="50" fill="#1d1b4f"/></g>
+<rect x="244" y="124" width="14" height="16" fill="#ffd84a"/><rect x="312" y="124" width="14" height="16" fill="#ffd84a"/>
+<path d="M0 200 h400" stroke="#8a8aa6" stroke-width="10" opacity=".35"/>
+<g fill="#1d1b4f" stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M60 140 q10 -14 20 0 q-8 -4 -10 6z"/><path d="M110 110 q10 -14 20 0 q-8 -4 -10 6z"/><path d="M150 150 q10 -14 20 0 q-8 -4 -10 6z"/></g>
+<g stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><line x1="40" y1="190" x2="40" y2="130"/><line x1="26" y1="146" x2="54" y2="146"/></g></svg>
